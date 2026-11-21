@@ -1,94 +1,164 @@
+<div align="center">
+
+<img src="https://www.gitskins.com/api/readme-reference/hero?username=shivam-rajput-09&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Shivam Kumar profile banner" />
+
+<br/>
+
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Hi%20%F0%9F%91%8B%20I'm%20Shivam%20Kumar;Building%20with%20HTML%20%C2%B7%20Python%20%C2%B7%20JavaScript;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+
+<br/>
+
+<a href="https://github.com/shivam-rajput-09"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ⚡ whoami
+
+```typescript
+const shivam_rajput_09: Developer = {
+  name:      "Shivam Kumar",
+  role:      "Frontend or full-stack engineer",
+  location:  "Building from the open web",
+  currently: "building in public",
+  stack:     ["HTML", "Python", "JavaScript", "CSS", "C++"],
+  mantra:    "Make useful things, then make them delightful 🚀",
+};
+```
+
+> Hi 👋 I'm Shivam Kumar
+
+
+
+> 
+> **Collaborations welcome when they are meaningful 🤝**
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ⚔️ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html%2Cpython%2Cjavascript%2Ccss%2Ccpp&perline=8&theme=dark" alt="Tech stack" />
+
+<br/><br/>
+
+**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+
+<img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🌌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**DSA-150**
+
+this is my repository about my dsa journey. All the question which i will solve on leetcode i will push them here.
+
+`C++` · `1 stars`
+
+<a href="https://github.com/Shivam-rajput-09/DSA-150"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**E-ccommerce-Website**
+
+This reprository is made  for the source code of our project E commerce website.
+
+`HTML` · `0 stars`
+
+<a href="https://github.com/Shivam-rajput-09/E-ccommerce-Website"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**LifeOS**
+
+LifeOS is a personal life management and digital memory platform that helps users organize their goals, memories, timeline, documents, and important moments—all in one place. Built with React, LifeOS focuses on creating a clean and interactive frontend experience for managing your personal journey.  Shorter GitHub-style version:
+
+`Open source` · `0 stars`
+
+<a href="https://github.com/Shivam-rajput-09/LifeOS"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Shivam-rajput-09**
+
+Config files for my GitHub profile.
+
+`Open source` · `0 stars`
+
+<a href="https://github.com/Shivam-rajput-09/Shivam-rajput-09"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+
+<br/>
+
+- **smartresume-ai** — Featured work · <a href="https://github.com/Shivam-rajput-09/smartresume-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</details>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=shivam-rajput-09&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+
+<br/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=shivam-rajput-09&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
 <p align="center">
-  <img src="profilebanner.png" width="100%" alt="Shivam Kumar Banner">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=shivam-rajput-09&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187856937%3Fu%3Dc848ffb8e0fdd2ced93aaa423a07393fba6e69cd%26v%3D4" alt="shivam-rajput-09 heatmap visual" />
 </p>
 
-<h1 align="center">
-Hi 👋 I'm Shivam Kumar
-</h1>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-<h3 align="center">
-Java Developer • Full Stack Learner • DSA Enthusiast
-</h3>
+## 🏆 Beyond the Code
 
-<p align="center">
+* 🧠 **Profile signal:** 72 contributions in the last year
+* 🚀 **Builder energy:** 8 public repositories
+* ⭐ **Community signal:** 1 stars across featured work
+* 🗣️ **Open to:** interesting collaborations and useful products
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3500&pause=1200&color=00FF41&center=true&vCenter=true&width=700&lines=Building+Cool+Projects;Grinding+LeetCode;Learning+System+Design;Open+Source+Enthusiast;Always+Learning+Something+New"/>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=shivam-rajput-09&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-</p>
+<div align="center">
 
-<p align="center">
+## 🤝 Let's Build Something Meaningful
 
-<a href="mailto:shivamkumar100406@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+I build useful software and enjoy turning ambitious ideas into working products.
 
-<a href="https://www.linkedin.com/in/shivam-kumar-867967331/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://github.com/shivam-rajput-09"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
 
-<a href="https://leetcode.com/u/shivcode4lyf/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<br/><br/>
 
-<a href="https://github.com/Shivam-rajput-09">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+***⭐ From [Shivam Kumar](https://github.com/shivam-rajput-09) · built with code, AI & a little chaos 😈***
 
-</p>
-
-## 💻 About Me
-
-👨‍💻 Shivam Kumar
-🎓 B.Tech Computer Science Student
-☕ Java Developer
-📚 DSA Enthusiast
-🌐 Full Stack Learner
-
-
-------------------------------------------------
-## Currently Learning
-
-• Solving LeetCode every day  <br>
-• Building Full Stack Projects<br>
-• Learning System Design<br>
-• Exploring Open Source
-
-------------------------------------------------
-
-## ⚒️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <br>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <br>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shivam-rajput-09&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-rajput-09&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Shivam-rajput-09&theme=tokyonight&hide_border=true"/>
-
-</p>
+</div>
